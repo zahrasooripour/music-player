@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <title>Music Player</title>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div id="image">
+                <div id="blacklayer"></div>
+                <img src="picture/erfantahmasbi.jpg" alt="" id="bg_image">
+            </div>
+            <div id="menu">
+                <img src="picture/icons8-menu-40 (1).png" alt="">
+                <img src="picture/icons8-search-40 (2).png" alt="">
+            </div>
+            <div id="volume">
+                <img src="picture/icons8-volume-40.png" alt="" id="volume_down">
+                <input type="range" class="slider" id="volume_slider" min="0" max="100" step="1" value="100">
+                <img src="picture/icons8-volume-40 (1).png" alt="" id="volume_up">
+            </div>
+            <div id="music-image">
+                <div id="circle_image">
+                    <img src="picture/erfantahmasbi.jpg" alt="" id="cover_image">
+                </div>
+                <div id="music-title">
+                    <h5 id="playlist_status">Emshab</h5>
+                    <h6 id="playlist_artist">ERFAN TAHMASBI</h6>
+                </div>
+            </div>
+            <div id="music-menu">
+                <button id="random">
+                    <img src="picture/icons8-shuffle-40.png" alt="">
+                </button>
+                <button id="muteBtn">
+                    <img src="picture/icons8-speaker-40.png" alt="">
+                </button>
+            </div>
+            <div id="current_time">
+                <span id="currentTimeText">00:00</span>
+                <span id="durationTimeText">00:00</span>
+            </div>
+            <input type="range" class="scroll_slider" id="scroll_slider" min="0" max="100" value="0" step="1">
+            <div id="buttons">
+                <button class="repeat" id="repeat">
+                    <img src="picture/icons8-repeat-40.png" alt="">
+                </button>
+                <div>
+                    <button class="prev" id="prev_btn">
+                    <img src="picture/icons8-end-40.png" alt="">
+                </button>
+                <button class="play" id="play_pausebtn">
+                    <img src="picture/icons8-play-40.png" alt="">
+                </button>
+                <button class="next" id="next_btn">
+                    <img src="picture/icons8-next-40.png" alt="">
+                </button>
+                
+                <span class="like">
+                    <img src="picture/icons8-like-40.png" alt="">
+                </span>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
